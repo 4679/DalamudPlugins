@@ -1,0 +1,20 @@
+{
+  "Author": "Baka",
+  "Name": "SMTCHonorific",
+  "InternalName": "SMTCHonorific",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "通过 Windows SMTC 读取系统正在播放的歌曲信息，并借助 Honorific 插件将其设置为角色称号。",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "music",
+    "smtc",
+    "honorific"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "把你正在听的歌显示在头顶",
+  "AcceptsFeedback": true
+}
