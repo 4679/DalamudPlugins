@@ -17,5 +17,43 @@
 		"DownloadLinkInstall": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/SMTCHonorific/latest.zip",
 		"DownloadLinkTesting": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/SMTCHonorific/latest.zip",
 		"DownloadLinkUpdate": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/SMTCHonorific/latest.zip"
+	},
+	{
+		"Author": "Baka",
+		"Name": "DLSS Fix",
+		"Punchline": "把 FFXIV 的 DLSS 内部分辨率钉死为你要的倍率",
+		"Description": "固定 DLSS 的内部分辨率：正常游玩与 GPose 各一套倍率或质量档（超性能/性能/平衡/质量/DLAA/自定义），把 RenderTargetManager 的 DRS 范围（RenderHeight/Min/Max）和 Dlss.Requested 同时钉死，绕开游戏动态分辨率与 DynamicRezoActive=false 退化成 DLAA 的问题。不写游戏目录、不改 NVIDIA 设置；DLSS preset 由外部（NVIDIA App / DLSSTweaks）控制。",
+		"InternalName": "DLSSFix",
+		"AssemblyVersion": "0.1.0.0",
+		"RepoUrl": "https://github.com/4679/DalamudPlugins",
+		"ApplicableVersion": "any",
+		"DalamudApiLevel": 15,
+		"Tags": ["dlss", "resolution", "graphics", "upscaling"],
+		"IsHide": false,
+		"IsTestingExclusive": false,
+		"DownloadCount": 0,
+		"LastUpdate": 1796052051,
+		"DownloadLinkInstall": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/DLSSFix/latest.zip",
+		"DownloadLinkTesting": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/DLSSFix/latest.zip",
+		"DownloadLinkUpdate": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/DLSSFix/latest.zip"
+	},
+	{
+		"Author": "Baka",
+		"Name": "SMSM",
+		"Punchline": "把 SMSM（Silent's Messy Shader Mod）的电影感色调和后处理效果搬进 Dalamud",
+		"Description": "SMSM = Silent's Messy Shader Mod（s-ilent/smsm-ff14）的 Dalamud 重写版：进程内替换 FFXIV 的 pixel shader。包含电影感色调（SMSM A 预设 + 抖动 + 高光压缩 + 锐化）、暗角抖动、径向模糊 / 光束、GPose 散景、法线阴影（含假高光）、柔和 bloom。逐项可开关，开关状态持久化，不写游戏目录、不需要 3DMigoto。",
+		"InternalName": "SmsmDalamud",
+		"AssemblyVersion": "1.0.0.0",
+		"RepoUrl": "https://github.com/4679/DalamudPlugins",
+		"ApplicableVersion": "any",
+		"DalamudApiLevel": 15,
+		"Tags": ["smsm", "shader", "graphics", "tonemapping", "bloom"],
+		"IsHide": false,
+		"IsTestingExclusive": false,
+		"DownloadCount": 0,
+		"LastUpdate": 1796052051,
+		"DownloadLinkInstall": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/SmsmDalamud/latest.zip",
+		"DownloadLinkTesting": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/SmsmDalamud/latest.zip",
+		"DownloadLinkUpdate": "https://raw.githubusercontent.com/4679/DalamudPlugins/main/SmsmDalamud/latest.zip"
 	}
 ]

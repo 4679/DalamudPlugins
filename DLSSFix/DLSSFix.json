@@ -1,0 +1,24 @@
+{
+  "Author": "Baka",
+  "Name": "DLSS Fix",
+  "InternalName": "DLSSFix",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "固定 DLSS 的内部分辨率：正常游玩与 GPose 各一套倍率或质量档（超性能/性能/平衡/质量/DLAA/自定义），把 RenderTargetManager 的 DRS 范围（RenderHeight/Min/Max）和 Dlss.Requested 同时钉死，绕开游戏动态分辨率与 DynamicRezoActive=false 退化成 DLAA 的问题。不写游戏目录、不改 NVIDIA 设置；DLSS preset 由外部（NVIDIA App / DLSSTweaks）控制。",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "dlss",
+    "resolution",
+    "graphics",
+    "upscaling"
+  ],
+  "CategoryTags": [
+    "other"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "把 FFXIV 的 DLSS 内部分辨率钉死为你要的倍率",
+  "AcceptsFeedback": true
+}
