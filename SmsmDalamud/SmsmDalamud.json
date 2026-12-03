@@ -2,7 +2,7 @@
   "Author": "Baka",
   "Name": "SMSM",
   "InternalName": "SmsmDalamud",
-  "AssemblyVersion": "1.0.0.0",
+  "AssemblyVersion": "1.0.1.0",
   "Description": "SMSM = Silent's Messy Shader Mod（s-ilent/smsm-ff14）的 Dalamud 重写版：进程内替换 FFXIV 的 pixel shader。包含电影感色调（SMSM A 预设 + 抖动 + 高光压缩 + 锐化）、暗角抖动、径向模糊 / 光束、GPose 散景、法线阴影（含假高光）、柔和 bloom。逐项可开关，开关状态持久化，不写游戏目录、不需要 3DMigoto。",
   "ApplicableVersion": "any",
   "Tags": [
